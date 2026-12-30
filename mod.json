@@ -1,0 +1,11 @@
+{
+  "id": "amethyst.fmod-api",
+  "name": "FMOD API",
+  "version": "1.0.0",
+  "developer": "Amethyst Team",
+  "description": "Lets other mods use FMOD: play sounds, add effects to the music and follow the beat. Does nothing by itself. Needs Boomlings 2.21.",
+  "amethyst": 1,
+  "source": "https://github.com/gmdamethyst/fmod-api",
+  "network": [],
+  "settings": []
+}
