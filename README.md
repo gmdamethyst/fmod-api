@@ -70,9 +70,3 @@ And a few extras:
 - A limiter comes last, so stacked effects can't hurt anyone's ears.
 - Per mod: 128 sounds, 32 playing at once, 32 effects and 32 groups.
 - When a mod is turned off, its sounds and effects go away and the game's volume, pitch and pan go back to normal.
-
-## Build it
-
-With the Amethyst SDK next to this folder, run `python ../Amethyst-SDK/amethyst.py build` in here.
-
-FMOD is made by Firelight Technologies Pty Ltd. This mod contains no FMOD code: the game does. Boomlings was created by RobTop Games. This is fan-made and isn't run or endorsed by RobTop or Firelight.
